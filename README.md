@@ -1,4 +1,4 @@
-## E-commerce Analysis using MySQL
+# E-commerce Analysis using MySQL
 This repository contains a comprehensive **E-commerce Data Analysis project using MySQL**, focused on solving real-world business problems through structured querying and relational database concepts.
 The project is divided into two major parts:
 1. **Analysis using the ClassicModels dataset** (industry-standard sample database)
@@ -6,16 +6,12 @@ The project is divided into two major parts:
 
 It demonstrates strong proficiency in **SQL for Data Analyst roles**, covering data exploration, business insights, and database design.
 
----
-
 ## Objectives
 * Analyze customer behavior, orders, payments, and product performance
 * Apply SQL to answer real business-driven questions
 * Practice joins, subqueries, aggregations, and advanced filtering
 * Design a normalized relational database with constraints and relationships
 * Strengthen analytical thinking using structured data
-
----
 
 ## ClassicModels Dataset
 Used for analytical querying on:
@@ -40,8 +36,6 @@ Manually designed and implemented using MySQL, including:
 * Shipping_Details
 
 Includes proper **primary keys, foreign keys, constraints, and cascading rules**.
-
----
 
 ## SQL Concepts & Commands Used: -
 
@@ -76,8 +70,6 @@ Includes proper **primary keys, foreign keys, constraints, and cascading rules**
 * Constraints and cascading (`ON DELETE`, `ON UPDATE`)
 * Data integrity enforcement
 
----
-
 ## Key Business Questions Answered
 
 * Which customers generate the highest revenue?
@@ -86,8 +78,6 @@ Includes proper **primary keys, foreign keys, constraints, and cascading rules**
 * How does order volume vary year-wise?
 * Which employees handle the most customer orders?
 * How can an e-commerce database be designed for scalability?
-
----
 
 ## Project Outcomes
 
